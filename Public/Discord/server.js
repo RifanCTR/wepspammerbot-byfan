@@ -9,7 +9,7 @@ const {
 } = require("discord.js");
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000; 
 
 app.use(express.json({ limit: "1mb" }));
 app.use(express.static("public"));
@@ -506,9 +506,9 @@ app.use((err, req, res, next) => {
   });
 });
 
-app.listen(PORT, "127.0.0.1", () => {
+app.listen(PORT, "0.0.0.0", () => {
   console.log("--------------------------------");
   console.log("       IPAN SENDER AKTIF");
   console.log("--------------------------------");
-  console.log(`Website: http://localhost:${PORT}`);
+  console.log(`Website berjalan di port ${PORT}`);
 });
