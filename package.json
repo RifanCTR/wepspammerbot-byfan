@@ -1,0 +1,7 @@
+{
+  "name": "fan-tools-runner",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node runlocal.js"
+  }
+}
