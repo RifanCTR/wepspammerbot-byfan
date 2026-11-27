@@ -58,6 +58,6 @@ app.post("/api/webhook-test", async (req, res) => {
   }
 });
 
-app.listen(PORT, () => {
-  console.log(`Discord Hooks berjalan di http://localhost:${PORT}`);
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`[Discord WebHooks] Server Local On`);
 });
