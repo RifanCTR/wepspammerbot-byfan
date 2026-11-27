@@ -85,7 +85,7 @@ pkg install nodejs git -y
 **2. Clone repository:**
 
 ```bash
-git clone https://github.com/username/nama-repo.git](https://github.com/RifanCTR/wepspammerbot-byfan.git
+git clone https://github.com/RifanCTR/wepspammerbot-byfan.git
 ```
 
 **3. Masuk ke direktori project:**
