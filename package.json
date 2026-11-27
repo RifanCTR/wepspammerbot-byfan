@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "scripts": {
     "install-all": "npm install && cd Public/Discord-WebHooks && npm install && cd ../Discord && npm install && cd ../..",
-    "start": "node jalankan.js"
+    "start": "node runlocal.js"
   }
 }
